@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/my-orders/layout,_N_T_/my-orders/page,_N_T_/my-orders"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/my-orders/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/d339eac054b3140fbf4b5c2abe26230ce423012c90a35f8bb87fa5ceaa2b5e94/$/my-orders",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/my-orders/page"
+    },
+    "isFallback": false
+  }
+}

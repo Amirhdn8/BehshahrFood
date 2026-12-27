@@ -1,0 +1,12 @@
+{
+  "app": {
+    "[project]/src/app/cart/page": [],
+    "[project]/src/app/categories/page": [],
+    "[project]/src/app/login/page": [],
+    "[project]/src/app/page": [],
+    "[project]/src/app/restaurant/[id]/page": []
+  },
+  "appUsingSizeAdjust": false,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

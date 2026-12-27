@@ -1,0 +1,3 @@
+"use client";
+const tabs={admin:["نمای کلی","سفارش‌ها","فاکتورهای خرید","کاربران","رستوران‌ها","برترین‌ها"],restaurant:["نمای کلی","سفارش‌ها","فاکتورهای خرید","مدیریت منو","پروفایل"],customer:["نمای کلی","سفارش‌های من","نشانی‌ها"]} as const;
+export default function PanelTabs({role,active,onChange}:{role:keyof typeof tabs;active:string;onChange:(tab:string)=>void}){return <nav aria-label="بخش‌های پنل" className="mb-6 flex flex-wrap gap-2">{tabs[role].map(tab=><button key={tab} type="button" onClick={()=>onChange(tab)} aria-current={active===tab?"page":undefined} className={`rounded-xl px-4 py-2 text-sm font-bold transition ${active===tab?"bg-orange-500 text-black":"border border-white/10 bg-white/[0.03] text-gray-300 hover:border-orange-500/60"}`}>{tab}</button>)}</nav>}

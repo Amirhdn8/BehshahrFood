@@ -1,0 +1,16 @@
+{
+  "/About": "pages/About.html",
+  "/Auth": "pages/Auth.html",
+  "/Cart": "pages/Cart.html",
+  "/CategoryFoods": "pages/CategoryFoods.html",
+  "/Favorites": "pages/Favorites.html",
+  "/HeaderCategories": "pages/HeaderCategories.html",
+  "/Home": "pages/Home.html",
+  "/MyOrders": "pages/MyOrders.html",
+  "/RestaurantMenu": "pages/RestaurantMenu.html",
+  "/Restaurants": "pages/Restaurants.html",
+  "/_app": "pages/_app.js",
+  "/_document": "pages/_document.js",
+  "/_error": "pages/_error.js",
+  "/404": "pages/404.html"
+}

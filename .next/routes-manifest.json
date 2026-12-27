@@ -1,0 +1,320 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "hybrid",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/api/orders/[id]/status",
+      "regex": "^/api/orders/([^/]+?)/status(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/orders/(?<nxtPid>[^/]+?)/status(?:/)?$"
+    },
+    {
+      "page": "/api/restaurants/[id]/menu",
+      "regex": "^/api/restaurants/([^/]+?)/menu(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/restaurants/(?<nxtPid>[^/]+?)/menu(?:/)?$"
+    },
+    {
+      "page": "/category/[slug]",
+      "regex": "^/category/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/category/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/food/[id]",
+      "regex": "^/food/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/food/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/restaurant/[id]",
+      "regex": "^/restaurant/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/restaurant/(?<nxtPid>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/about",
+      "regex": "^/about(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/about(?:/)?$"
+    },
+    {
+      "page": "/About",
+      "regex": "^/About(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/About(?:/)?$"
+    },
+    {
+      "page": "/admin",
+      "regex": "^/admin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin(?:/)?$"
+    },
+    {
+      "page": "/api/admin/featured",
+      "regex": "^/api/admin/featured(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/featured(?:/)?$"
+    },
+    {
+      "page": "/api/admin/overview",
+      "regex": "^/api/admin/overview(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/overview(?:/)?$"
+    },
+    {
+      "page": "/api/admin/restaurants",
+      "regex": "^/api/admin/restaurants(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/restaurants(?:/)?$"
+    },
+    {
+      "page": "/api/admin/users",
+      "regex": "^/api/admin/users(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/users(?:/)?$"
+    },
+    {
+      "page": "/api/auth/login",
+      "regex": "^/api/auth/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/login(?:/)?$"
+    },
+    {
+      "page": "/api/auth/logout",
+      "regex": "^/api/auth/logout(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/logout(?:/)?$"
+    },
+    {
+      "page": "/api/auth/me",
+      "regex": "^/api/auth/me(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/me(?:/)?$"
+    },
+    {
+      "page": "/api/auth/register",
+      "regex": "^/api/auth/register(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/register(?:/)?$"
+    },
+    {
+      "page": "/api/customer/addresses",
+      "regex": "^/api/customer/addresses(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/customer/addresses(?:/)?$"
+    },
+    {
+      "page": "/api/customer/favorites",
+      "regex": "^/api/customer/favorites(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/customer/favorites(?:/)?$"
+    },
+    {
+      "page": "/api/invoices",
+      "regex": "^/api/invoices(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/invoices(?:/)?$"
+    },
+    {
+      "page": "/api/orders",
+      "regex": "^/api/orders(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/orders(?:/)?$"
+    },
+    {
+      "page": "/api/public/featured",
+      "regex": "^/api/public/featured(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/public/featured(?:/)?$"
+    },
+    {
+      "page": "/api/restaurant/menu",
+      "regex": "^/api/restaurant/menu(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/restaurant/menu(?:/)?$"
+    },
+    {
+      "page": "/api/restaurant/menu/upload",
+      "regex": "^/api/restaurant/menu/upload(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/restaurant/menu/upload(?:/)?$"
+    },
+    {
+      "page": "/api/restaurant/profile",
+      "regex": "^/api/restaurant/profile(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/restaurant/profile(?:/)?$"
+    },
+    {
+      "page": "/api/restaurants",
+      "regex": "^/api/restaurants(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/restaurants(?:/)?$"
+    },
+    {
+      "page": "/Auth",
+      "regex": "^/Auth(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/Auth(?:/)?$"
+    },
+    {
+      "page": "/cart",
+      "regex": "^/cart(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/cart(?:/)?$"
+    },
+    {
+      "page": "/Cart",
+      "regex": "^/Cart(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/Cart(?:/)?$"
+    },
+    {
+      "page": "/categories",
+      "regex": "^/categories(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/categories(?:/)?$"
+    },
+    {
+      "page": "/CategoryFoods",
+      "regex": "^/CategoryFoods(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/CategoryFoods(?:/)?$"
+    },
+    {
+      "page": "/customer-panel",
+      "regex": "^/customer\\-panel(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/customer\\-panel(?:/)?$"
+    },
+    {
+      "page": "/favorites",
+      "regex": "^/favorites(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/favorites(?:/)?$"
+    },
+    {
+      "page": "/Favorites",
+      "regex": "^/Favorites(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/Favorites(?:/)?$"
+    },
+    {
+      "page": "/HeaderCategories",
+      "regex": "^/HeaderCategories(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/HeaderCategories(?:/)?$"
+    },
+    {
+      "page": "/Home",
+      "regex": "^/Home(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/Home(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    },
+    {
+      "page": "/my-orders",
+      "regex": "^/my\\-orders(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/my\\-orders(?:/)?$"
+    },
+    {
+      "page": "/MyOrders",
+      "regex": "^/MyOrders(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/MyOrders(?:/)?$"
+    },
+    {
+      "page": "/restaurant-panel",
+      "regex": "^/restaurant\\-panel(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/restaurant\\-panel(?:/)?$"
+    },
+    {
+      "page": "/RestaurantMenu",
+      "regex": "^/RestaurantMenu(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/RestaurantMenu(?:/)?$"
+    },
+    {
+      "page": "/restaurants",
+      "regex": "^/restaurants(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/restaurants(?:/)?$"
+    },
+    {
+      "page": "/Restaurants",
+      "regex": "^/Restaurants(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/Restaurants(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

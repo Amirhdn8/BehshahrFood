@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/restaurant-panel/layout,_N_T_/restaurant-panel/page,_N_T_/restaurant-panel"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/restaurant-panel/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/6594cfa1c83ff58e9b791660b586f0cbdfccb798186e46c66965be73980ff5f3/$/restaurant-panel",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/restaurant-panel/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/customer-panel/layout,_N_T_/customer-panel/page,_N_T_/customer-panel"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/customer-panel/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/6bc62bd278a78634cd40e0d48af2d4ad10a6bb6e79eb31158657822863b16860/$/customer-panel",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/customer-panel/page"
+    },
+    "isFallback": false
+  }
+}
